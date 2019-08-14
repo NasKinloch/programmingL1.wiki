@@ -1,0 +1,1 @@
+The game will run with a sprite running right on the screen jumping over objects and over time the pace of the game will speed up and you can keep on restarting from 0 and try and get a new score.
